@@ -1,1 +1,1 @@
-![](https://res.cloudinary.com/dwphwqyrn/image/upload/v1673333251/Screen_Shot_2023-01-09_at_9.52.04_PM_z28exi.png)
+![](https://res.cloudinary.com/dwphwqyrn/image/upload/v1673413873/Untitled_qdajat.png)
